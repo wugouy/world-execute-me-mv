@@ -1,0 +1,689 @@
+{
+  "directory": "build/v3/me-os/full/fast_iter_05_4k_final/frames_render/MeosFinalB2",
+  "pattern": "*.png",
+  "hash": "sha256",
+  "start_index": 1748,
+  "analyzedFrames": 453,
+  "firstFile": "element-1748.png",
+  "lastFile": "element-2200.png",
+  "identicalAdjacentPairs": 80,
+  "duplicateRuns": [
+    {
+      "start_frame": "element-1748.png",
+      "end_frame": "element-1750.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1751.png",
+      "end_frame": "element-1753.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1754.png",
+      "end_frame": "element-1756.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1757.png",
+      "end_frame": "element-1759.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1760.png",
+      "end_frame": "element-1762.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1763.png",
+      "end_frame": "element-1765.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1766.png",
+      "end_frame": "element-1768.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1769.png",
+      "end_frame": "element-1771.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1772.png",
+      "end_frame": "element-1774.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1775.png",
+      "end_frame": "element-1777.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1778.png",
+      "end_frame": "element-1780.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1781.png",
+      "end_frame": "element-1783.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1784.png",
+      "end_frame": "element-1786.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1787.png",
+      "end_frame": "element-1789.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1790.png",
+      "end_frame": "element-1792.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1793.png",
+      "end_frame": "element-1794.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1795.png",
+      "end_frame": "element-1797.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1798.png",
+      "end_frame": "element-1800.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1801.png",
+      "end_frame": "element-1803.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1804.png",
+      "end_frame": "element-1806.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1807.png",
+      "end_frame": "element-1809.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1810.png",
+      "end_frame": "element-1812.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1813.png",
+      "end_frame": "element-1815.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1816.png",
+      "end_frame": "element-1818.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1819.png",
+      "end_frame": "element-1821.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1822.png",
+      "end_frame": "element-1824.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1825.png",
+      "end_frame": "element-1827.png",
+      "identical_pairs": 2
+    },
+    {
+      "start_frame": "element-1828.png",
+      "end_frame": "element-1829.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1938.png",
+      "end_frame": "element-1939.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1942.png",
+      "end_frame": "element-1943.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1945.png",
+      "end_frame": "element-1946.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1948.png",
+      "end_frame": "element-1949.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1952.png",
+      "end_frame": "element-1953.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1955.png",
+      "end_frame": "element-1956.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1958.png",
+      "end_frame": "element-1959.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1962.png",
+      "end_frame": "element-1963.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1965.png",
+      "end_frame": "element-1966.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1969.png",
+      "end_frame": "element-1970.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1972.png",
+      "end_frame": "element-1973.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1975.png",
+      "end_frame": "element-1976.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1979.png",
+      "end_frame": "element-1980.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1982.png",
+      "end_frame": "element-1983.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1985.png",
+      "end_frame": "element-1986.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1989.png",
+      "end_frame": "element-1990.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-1994.png",
+      "end_frame": "element-1995.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-2001.png",
+      "end_frame": "element-2002.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-2009.png",
+      "end_frame": "element-2010.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-2016.png",
+      "end_frame": "element-2017.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-2023.png",
+      "end_frame": "element-2024.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-2031.png",
+      "end_frame": "element-2032.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-2038.png",
+      "end_frame": "element-2039.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-2045.png",
+      "end_frame": "element-2046.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-2053.png",
+      "end_frame": "element-2054.png",
+      "identical_pairs": 1
+    },
+    {
+      "start_frame": "element-2199.png",
+      "end_frame": "element-2200.png",
+      "identical_pairs": 1
+    }
+  ],
+  "duplicatePairs": [
+    {
+      "previous": "element-1748.png",
+      "current": "element-1749.png",
+      "current_position": 1
+    },
+    {
+      "previous": "element-1749.png",
+      "current": "element-1750.png",
+      "current_position": 2
+    },
+    {
+      "previous": "element-1751.png",
+      "current": "element-1752.png",
+      "current_position": 4
+    },
+    {
+      "previous": "element-1752.png",
+      "current": "element-1753.png",
+      "current_position": 5
+    },
+    {
+      "previous": "element-1754.png",
+      "current": "element-1755.png",
+      "current_position": 7
+    },
+    {
+      "previous": "element-1755.png",
+      "current": "element-1756.png",
+      "current_position": 8
+    },
+    {
+      "previous": "element-1757.png",
+      "current": "element-1758.png",
+      "current_position": 10
+    },
+    {
+      "previous": "element-1758.png",
+      "current": "element-1759.png",
+      "current_position": 11
+    },
+    {
+      "previous": "element-1760.png",
+      "current": "element-1761.png",
+      "current_position": 13
+    },
+    {
+      "previous": "element-1761.png",
+      "current": "element-1762.png",
+      "current_position": 14
+    },
+    {
+      "previous": "element-1763.png",
+      "current": "element-1764.png",
+      "current_position": 16
+    },
+    {
+      "previous": "element-1764.png",
+      "current": "element-1765.png",
+      "current_position": 17
+    },
+    {
+      "previous": "element-1766.png",
+      "current": "element-1767.png",
+      "current_position": 19
+    },
+    {
+      "previous": "element-1767.png",
+      "current": "element-1768.png",
+      "current_position": 20
+    },
+    {
+      "previous": "element-1769.png",
+      "current": "element-1770.png",
+      "current_position": 22
+    },
+    {
+      "previous": "element-1770.png",
+      "current": "element-1771.png",
+      "current_position": 23
+    },
+    {
+      "previous": "element-1772.png",
+      "current": "element-1773.png",
+      "current_position": 25
+    },
+    {
+      "previous": "element-1773.png",
+      "current": "element-1774.png",
+      "current_position": 26
+    },
+    {
+      "previous": "element-1775.png",
+      "current": "element-1776.png",
+      "current_position": 28
+    },
+    {
+      "previous": "element-1776.png",
+      "current": "element-1777.png",
+      "current_position": 29
+    },
+    {
+      "previous": "element-1778.png",
+      "current": "element-1779.png",
+      "current_position": 31
+    },
+    {
+      "previous": "element-1779.png",
+      "current": "element-1780.png",
+      "current_position": 32
+    },
+    {
+      "previous": "element-1781.png",
+      "current": "element-1782.png",
+      "current_position": 34
+    },
+    {
+      "previous": "element-1782.png",
+      "current": "element-1783.png",
+      "current_position": 35
+    },
+    {
+      "previous": "element-1784.png",
+      "current": "element-1785.png",
+      "current_position": 37
+    },
+    {
+      "previous": "element-1785.png",
+      "current": "element-1786.png",
+      "current_position": 38
+    },
+    {
+      "previous": "element-1787.png",
+      "current": "element-1788.png",
+      "current_position": 40
+    },
+    {
+      "previous": "element-1788.png",
+      "current": "element-1789.png",
+      "current_position": 41
+    },
+    {
+      "previous": "element-1790.png",
+      "current": "element-1791.png",
+      "current_position": 43
+    },
+    {
+      "previous": "element-1791.png",
+      "current": "element-1792.png",
+      "current_position": 44
+    },
+    {
+      "previous": "element-1793.png",
+      "current": "element-1794.png",
+      "current_position": 46
+    },
+    {
+      "previous": "element-1795.png",
+      "current": "element-1796.png",
+      "current_position": 48
+    },
+    {
+      "previous": "element-1796.png",
+      "current": "element-1797.png",
+      "current_position": 49
+    },
+    {
+      "previous": "element-1798.png",
+      "current": "element-1799.png",
+      "current_position": 51
+    },
+    {
+      "previous": "element-1799.png",
+      "current": "element-1800.png",
+      "current_position": 52
+    },
+    {
+      "previous": "element-1801.png",
+      "current": "element-1802.png",
+      "current_position": 54
+    },
+    {
+      "previous": "element-1802.png",
+      "current": "element-1803.png",
+      "current_position": 55
+    },
+    {
+      "previous": "element-1804.png",
+      "current": "element-1805.png",
+      "current_position": 57
+    },
+    {
+      "previous": "element-1805.png",
+      "current": "element-1806.png",
+      "current_position": 58
+    },
+    {
+      "previous": "element-1807.png",
+      "current": "element-1808.png",
+      "current_position": 60
+    },
+    {
+      "previous": "element-1808.png",
+      "current": "element-1809.png",
+      "current_position": 61
+    },
+    {
+      "previous": "element-1810.png",
+      "current": "element-1811.png",
+      "current_position": 63
+    },
+    {
+      "previous": "element-1811.png",
+      "current": "element-1812.png",
+      "current_position": 64
+    },
+    {
+      "previous": "element-1813.png",
+      "current": "element-1814.png",
+      "current_position": 66
+    },
+    {
+      "previous": "element-1814.png",
+      "current": "element-1815.png",
+      "current_position": 67
+    },
+    {
+      "previous": "element-1816.png",
+      "current": "element-1817.png",
+      "current_position": 69
+    },
+    {
+      "previous": "element-1817.png",
+      "current": "element-1818.png",
+      "current_position": 70
+    },
+    {
+      "previous": "element-1819.png",
+      "current": "element-1820.png",
+      "current_position": 72
+    },
+    {
+      "previous": "element-1820.png",
+      "current": "element-1821.png",
+      "current_position": 73
+    },
+    {
+      "previous": "element-1822.png",
+      "current": "element-1823.png",
+      "current_position": 75
+    },
+    {
+      "previous": "element-1823.png",
+      "current": "element-1824.png",
+      "current_position": 76
+    },
+    {
+      "previous": "element-1825.png",
+      "current": "element-1826.png",
+      "current_position": 78
+    },
+    {
+      "previous": "element-1826.png",
+      "current": "element-1827.png",
+      "current_position": 79
+    },
+    {
+      "previous": "element-1828.png",
+      "current": "element-1829.png",
+      "current_position": 81
+    },
+    {
+      "previous": "element-1938.png",
+      "current": "element-1939.png",
+      "current_position": 191
+    },
+    {
+      "previous": "element-1942.png",
+      "current": "element-1943.png",
+      "current_position": 195
+    },
+    {
+      "previous": "element-1945.png",
+      "current": "element-1946.png",
+      "current_position": 198
+    },
+    {
+      "previous": "element-1948.png",
+      "current": "element-1949.png",
+      "current_position": 201
+    },
+    {
+      "previous": "element-1952.png",
+      "current": "element-1953.png",
+      "current_position": 205
+    },
+    {
+      "previous": "element-1955.png",
+      "current": "element-1956.png",
+      "current_position": 208
+    },
+    {
+      "previous": "element-1958.png",
+      "current": "element-1959.png",
+      "current_position": 211
+    },
+    {
+      "previous": "element-1962.png",
+      "current": "element-1963.png",
+      "current_position": 215
+    },
+    {
+      "previous": "element-1965.png",
+      "current": "element-1966.png",
+      "current_position": 218
+    },
+    {
+      "previous": "element-1969.png",
+      "current": "element-1970.png",
+      "current_position": 222
+    },
+    {
+      "previous": "element-1972.png",
+      "current": "element-1973.png",
+      "current_position": 225
+    },
+    {
+      "previous": "element-1975.png",
+      "current": "element-1976.png",
+      "current_position": 228
+    },
+    {
+      "previous": "element-1979.png",
+      "current": "element-1980.png",
+      "current_position": 232
+    },
+    {
+      "previous": "element-1982.png",
+      "current": "element-1983.png",
+      "current_position": 235
+    },
+    {
+      "previous": "element-1985.png",
+      "current": "element-1986.png",
+      "current_position": 238
+    },
+    {
+      "previous": "element-1989.png",
+      "current": "element-1990.png",
+      "current_position": 242
+    },
+    {
+      "previous": "element-1994.png",
+      "current": "element-1995.png",
+      "current_position": 247
+    },
+    {
+      "previous": "element-2001.png",
+      "current": "element-2002.png",
+      "current_position": 254
+    },
+    {
+      "previous": "element-2009.png",
+      "current": "element-2010.png",
+      "current_position": 262
+    },
+    {
+      "previous": "element-2016.png",
+      "current": "element-2017.png",
+      "current_position": 269
+    },
+    {
+      "previous": "element-2023.png",
+      "current": "element-2024.png",
+      "current_position": 276
+    },
+    {
+      "previous": "element-2031.png",
+      "current": "element-2032.png",
+      "current_position": 284
+    },
+    {
+      "previous": "element-2038.png",
+      "current": "element-2039.png",
+      "current_position": 291
+    },
+    {
+      "previous": "element-2045.png",
+      "current": "element-2046.png",
+      "current_position": 298
+    },
+    {
+      "previous": "element-2053.png",
+      "current": "element-2054.png",
+      "current_position": 306
+    },
+    {
+      "previous": "element-2199.png",
+      "current": "element-2200.png",
+      "current_position": 452
+    }
+  ],
+  "duplicatePairsTruncated": false,
+  "maxIdenticalPairs": 0,
+  "thresholdExceeded": true,
+  "status": "FAIL",
+  "note": "Only byte-identical adjacent PNGs counted. PASS does not prove visual smoothness; review content/motion and contact sheets."
+}

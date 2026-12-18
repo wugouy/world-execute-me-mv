@@ -1,0 +1,30 @@
+{
+  "name": "world-execute-me-mv",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ME.OS interface-native fan MV source for world.execute(me); (Remotion). Bring your own rights-cleared audio; no copyrighted media is bundled.",
+  "license": "MIT",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "scripts": {
+    "studio": "remotion studio src/world-execute-v3/full/entry.tsx",
+    "typecheck": "tsc --noEmit",
+    "render:still:example": "remotion still src/world-execute-v3/full/entry.tsx MeosFinalB1 out/still.png --frame=206 --scale=1 --image-format=png",
+    "render:final-b1": "remotion render src/world-execute-v3/full/entry.tsx MeosFinalB1 out/final_b1 --sequence --image-format=png --muted --scale=2 --concurrency=6",
+    "render:final-b2": "remotion render src/world-execute-v3/full/entry.tsx MeosFinalB2 out/final_b2 --sequence --image-format=png --muted --scale=2 --concurrency=6",
+    "render:final-b3i": "remotion render src/world-execute-v3/full/entry.tsx MeosFinalB3I out/final_b3i --sequence --image-format=png --muted --scale=2 --concurrency=6",
+    "render:final-b3j": "remotion render src/world-execute-v3/full/entry.tsx MeosFinalB3J out/final_b3j --sequence --image-format=png --muted --scale=2 --concurrency=6",
+    "render:final-b4": "remotion render src/world-execute-v3/full/entry.tsx MeosFinalB4 out/final_b4 --sequence --image-format=png --muted --scale=2 --concurrency=6"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

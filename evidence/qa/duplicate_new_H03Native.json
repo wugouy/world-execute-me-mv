@@ -1,0 +1,29 @@
+{
+  "directory": "build/v3/me-os/full/fast_iter_05_4k_final/H03Native_fix_4k",
+  "pattern": "*.png",
+  "hash": "sha256",
+  "start_index": 0,
+  "analyzedFrames": 453,
+  "firstFile": "element-000.png",
+  "lastFile": "element-452.png",
+  "identicalAdjacentPairs": 1,
+  "duplicateRuns": [
+    {
+      "start_frame": "element-451.png",
+      "end_frame": "element-452.png",
+      "identical_pairs": 1
+    }
+  ],
+  "duplicatePairs": [
+    {
+      "previous": "element-451.png",
+      "current": "element-452.png",
+      "current_position": 452
+    }
+  ],
+  "duplicatePairsTruncated": false,
+  "maxIdenticalPairs": 1,
+  "thresholdExceeded": false,
+  "status": "PASS",
+  "note": "Only byte-identical adjacent PNGs counted. PASS does not prove visual smoothness; review content/motion and contact sheets."
+}

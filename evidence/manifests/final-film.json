@@ -1,0 +1,69 @@
+{
+  "project": "world.execute(me); · ME.OS (unofficial non-commercial fan MV)",
+  "final_film_not_redistributed": true,
+  "video": {
+    "file": "WORLD_EXECUTE_ME_FINAL_4K60_2160p.mp4",
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "frames": 12740,
+    "duration": 212.333333,
+    "video_codec": "h264 High@L5.2 yuv420p tv bt709",
+    "audio": "AAC LC 48000 Hz stereo ~320k",
+    "subtitle_streams": 0,
+    "bytes": 138653189,
+    "sha256": "FD4127A18B7BBA19DBF174EA47870E536890718EC55183739D2290496D908C74"
+  },
+  "rendering": {
+    "renderer": "Remotion 4.0.548 + React 19.3.1",
+    "method": "--scale=2 PNG sequence from 1920x1080; ffmpeg libx264 veryfast crf17 + AAC 320k",
+    "batches": {
+      "MeosFinalB1": 1783,
+      "MeosFinalB2": 2660,
+      "MeosFinalB3I": 2657,
+      "MeosFinalB3J": 1720,
+      "MeosFinalB4": 3920
+    },
+    "upscaled": false
+  },
+  "preserved_sources": {
+    "original_wav_sha256": "83D326C52AA192BD1803CB9257C9C511EB1037EA83044E26B82B7C6A6EA91184",
+    "old_1080p60_master_sha256": "91B2B9B47E416DFBEA6C51884575C0AC49343861AD605265FBFE2DEF38F67737",
+    "wav_redistributed": false,
+    "old_master_redistributed": false
+  },
+  "qa": {
+    "video_full_decode_frames": 12740,
+    "video_full_decode_exit": 0,
+    "audio_full_decode_exit": 0,
+    "h03_adjacent_identical_pairs_old": 80,
+    "h03_adjacent_identical_pairs_new": 1,
+    "h03_actual_frames": [
+      3531,
+      3983
+    ],
+    "i11_icons": 5,
+    "i11_left_slots_final": 5,
+    "i11_held_start": 5,
+    "i11_held_end": 0,
+    "keyword_coverage": {
+      "totalCues": 129,
+      "native": 84,
+      "native_partial": 5,
+      "lead_in": 22,
+      "add_candidate": 18,
+      "unresolved": 0
+    }
+  },
+  "external_subtitles": {
+    "redistributed": false,
+    "cues": 129,
+    "files_private": [
+      "bilingual SRT",
+      "English SRT",
+      "Chinese SRT",
+      "bilingual VTT"
+    ],
+    "embedded": false
+  }
+}

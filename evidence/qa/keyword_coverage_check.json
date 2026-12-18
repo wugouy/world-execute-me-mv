@@ -1,0 +1,17 @@
+{
+  "file": "build/v3/me-os/full/fast_iter_02_missing_keywords/keyword_coverage.json",
+  "status": "PASS",
+  "totalCues": 129,
+  "counts": {
+    "native": 84,
+    "native_partial": 5,
+    "lead_in": 22,
+    "add_candidate": 18
+  },
+  "topUnresolved": 0,
+  "resolvedRows": 129,
+  "unresolvedIds": [],
+  "errors": [],
+  "warnings": [],
+  "note": "Keyword audit != semantic audit. Also complete per-cue lyric-event contract and mute/cover review."
+}

@@ -1,0 +1,96 @@
+{
+  "schema": "mv-oss-selftest-1",
+  "date": "2026-12-19",
+  "status": "PASS",
+  "environment": {
+    "node": "v24.16.0",
+    "npm": "11.13.0",
+    "python": "3.13.6",
+    "remotion": "4.0.548"
+  },
+  "remotion": {
+    "npm_ci": {
+      "exit": 0,
+      "added_packages": 245
+    },
+    "typecheck": {
+      "command": "npm run typecheck",
+      "exit": 0
+    },
+    "browser_note": "used existing chrome-headless-shell via --browser-executable (offline-safe); standalone npm script may download it",
+    "silent_still": {
+      "composition": "MeosFinalB1",
+      "frame": 206,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "bytes": 1250613,
+      "sha256": "37C273D48B936196F83FB033B4B6C89814BC7C6D4A7DCA488C738C32AA916206",
+      "exit": 0,
+      "identical_to_original_project_still": true
+    },
+    "source_fix_during_packaging": "ActI.tsx: add slot.kind !== 'badge' guard for strict MiniMemento typing; no visual change to final render."
+  },
+  "cover": {
+    "finalize_cover_script_exit": 0,
+    "reproduced_clean_master_sha256": "868e23823a1a4b3f5963b3a62d421edff0c38c91ab007e0732e3fa2226553351",
+    "reproduced_equal_to_delivered_master": true
+  },
+  "qa_tools": {
+    "py_compile_exit": 0,
+    "keyword_coverage": {
+      "status": "PASS",
+      "totalCues": 129,
+      "native": 84,
+      "native_partial": 5,
+      "lead_in": 22,
+      "add_candidate": 18,
+      "unresolved": 0,
+      "evidence": "evidence/qa/keyword_coverage_check.json"
+    },
+    "duplicate_pngs": {
+      "old_adjacent_identical_pairs": 80,
+      "old_threshold0_exit": 1,
+      "new_adjacent_identical_pairs": 1,
+      "new_threshold1_exit": 0,
+      "evidence": [
+        "evidence/qa/duplicate_old_B2_H03.json",
+        "evidence/qa/duplicate_new_H03Native.json",
+        "evidence/qa/H03_stutter_fix.json"
+      ]
+    },
+    "check_av_final": {
+      "status": "PASS",
+      "streams": {
+        "video": 1,
+        "audio": 1,
+        "subtitle": 0
+      },
+      "decoded_video_frames": 12740,
+      "video_decode_exit": 0,
+      "audio_decode_exit": 0,
+      "evidence": "evidence/qa/final4k_check_av.json"
+    }
+  },
+  "external_subtitles": {
+    "script": "automation/subtitle/make_external_subs.py",
+    "exit": 0,
+    "cues": 129,
+    "bilingual_srt_byte_identical_to_private_delivery": true,
+    "media_not_included": true
+  },
+  "media_check": {
+    "audio_in_repo": false,
+    "full_lyrics_or_subtitles_in_repo": false,
+    "reference_image_in_repo": false,
+    "model_weights_in_repo": false,
+    "final_film_in_repo": false,
+    "selected_cover_included_under_CC_BY_NC_4_0": true
+  },
+  "limitations": [
+    "Semantic/mute-cover review remains human/agent judgment; keyword coverage is not semantic proof.",
+    "Private source media needed to rerun full film/sequence tests is not distributed.",
+    "Other style packs (2D illustration, particle, 2.5D, 3D) are starters, not validated production styles."
+  ]
+}

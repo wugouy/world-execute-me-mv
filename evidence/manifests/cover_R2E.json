@@ -1,0 +1,65 @@
+{
+  "selected_id": "R2E",
+  "name": "Ivory Editorial Poster",
+  "license": "CC-BY-NC-4.0",
+  "license_file": "media/cover_R2E/LICENSE.md",
+  "image_model": "Qwen-Image 2.1 (local ComfyUI; Qwen Research License Agreement)",
+  "generation": {
+    "seed": 5555,
+    "steps": 25,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "cfg": 1.0,
+    "raw_resolution": [
+      2048,
+      1152
+    ],
+    "prompt": "evidence/cover-prompts/r2_e_ivory_editorial.txt"
+  },
+  "reference": {
+    "file": "Moss-_00050_.png",
+    "provided_by": "project author",
+    "redistributed": false
+  },
+  "postproduction": {
+    "script": "automation/cover/finalize_cover.py",
+    "notes": "margin microtext inpaint + OFL UI labels; main title & portrait from Qwen output; 4K explicitly upscaled"
+  },
+  "deliverables": [
+    {
+      "file": "media/cover_R2E/COVER_R2E_avatar_1x1_1080.jpg",
+      "bytes": 564269,
+      "sha256": "8ea5f87885fd072e2408cb89d697d05329c4ae4d61956d6bd908e283808cba4a"
+    },
+    {
+      "file": "media/cover_R2E/COVER_R2E_avatar_1x1_1080.png",
+      "bytes": 1808230,
+      "sha256": "b593fe0bba031bce2c678042a8fee14b4bf1f6409b53a75d87820930487c82df"
+    },
+    {
+      "file": "media/cover_R2E/COVER_R2E_FINAL_1280x720.jpg",
+      "bytes": 527559,
+      "sha256": "71714a6cb0fc00765c89d2a143f251d89a2ad2385e75798cf0bea9c4f6e0745e"
+    },
+    {
+      "file": "media/cover_R2E/COVER_R2E_FINAL_clean_2048x1152.jpg",
+      "bytes": 1155673,
+      "sha256": "856e9fe9a7ab39cbd8917165121981abf11c845411632fef2a1e202ad7706793"
+    },
+    {
+      "file": "media/cover_R2E/COVER_R2E_FINAL_clean_2048x1152.png",
+      "bytes": 3508101,
+      "sha256": "868e23823a1a4b3f5963b3a62d421edff0c38c91ab007e0732e3fa2226553351"
+    },
+    {
+      "file": "media/cover_R2E/COVER_R2E_FINAL_upscaled_3840x2160.jpg",
+      "bytes": 3071043,
+      "sha256": "7ac87643ff737a4ccc95b77c6e521166331a1922547e826bed3112b26d6c99f2"
+    },
+    {
+      "file": "media/cover_R2E/COVER_R2E_FINAL_upscaled_3840x2160.png",
+      "bytes": 10044734,
+      "sha256": "2af8ab3217d149249f90546c0d72e0d52c718ceafd9e6b3f006f68341dd2a80a"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "old": {
+    "frames": 453,
+    "identical_adjacent_pairs": 80,
+    "unique_transitions": 372,
+    "dup_local_first": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14,
+      16,
+      17,
+      19,
+      20,
+      22,
+      23,
+      25,
+      26,
+      28,
+      29,
+      31,
+      32,
+      34,
+      35,
+      37,
+      38,
+      40,
+      41,
+      43,
+      44
+    ],
+    "dup_actual_first": [
+      3532,
+      3533,
+      3535,
+      3536,
+      3538,
+      3539,
+      3541,
+      3542,
+      3544,
+      3545,
+      3547,
+      3548,
+      3550,
+      3551,
+      3553,
+      3554,
+      3556,
+      3557,
+      3559,
+      3560
+    ]
+  },
+  "new": {
+    "frames": 453,
+    "identical_adjacent_pairs": 1,
+    "unique_transitions": 451,
+    "dup_actual_first": [
+      3983
+    ]
+  },
+  "replace_range_actual_frames": [
+    3531,
+    3983
+  ],
+  "replace_count": 453,
+  "mismatch_after_link": 0,
+  "actual_range_sec": [
+    58.85,
+    66.383333
+  ]
+}
